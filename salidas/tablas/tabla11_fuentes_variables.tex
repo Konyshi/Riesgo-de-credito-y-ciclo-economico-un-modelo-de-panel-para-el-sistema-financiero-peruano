@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Fuentes y variables de la base de datos}
+\label{tab:fuentes}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Variable & Fuente & Vía de extracción & Unidad & Frecuencia \\
+\midrule
+Morosidad por entidad (variable dependiente) & SBS, Boletín estadístico & Descarga programática (XLS) & \% & Mensual \\
+Créditos directos por entidad & SBS, Boletín estadístico & Descarga programática (XLS) & miles de S/ & Mensual \\
+Crecimiento interanual del PBI (ciclo) & BCRPData, serie PN01770AM & API REST & \% & Mensual \\
+Tasa activa TAMN & BCRPData, serie PN07807NM & API REST & \% efectivo anual & Mensual \\
+Desempleo en Lima Metropolitana & BCRPData, serie PN38063GM & API REST & \% & Mensual \\
+Tipo de cambio interbancario & BCRPData, serie PN01207PM & API REST & S/ por US\$ & Mensual \\
+Crédito al sector privado en MN & BCRPData, serie PN00496MM & API REST & millones de S/ & Mensual \\
+Crédito al sector privado en ME & BCRPData, serie PN00499MM & API REST & millones de US\$ & Mensual \\
+\bottomrule
+\end{tabular}
+\par\footnotesize \textit{Nota.} Construida con el código de extracción de este proyecto; ventana 2018-01 a 2025-12. La llave de unión es entidad y mes. El diccionario completo está en el anexo.
+\end{table}

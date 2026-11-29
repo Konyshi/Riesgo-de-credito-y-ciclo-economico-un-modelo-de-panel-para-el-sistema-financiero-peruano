@@ -1,0 +1,18 @@
+Especificación,Efecto acumulado (pp),Error estándar,IC95% inferior,IC95% superior,Observaciones,Entidades
+"Modelo (3) base, EE por entidad",0.038,0.014,0.010,0.066,2730,35
+"Modelo (3), EE por entidad y mes",0.038,0.013,0.013,0.063,2730,35
+"Modelo (3), EE Driscoll-Kraay",0.038,0.010,0.019,0.057,2730,35
+Morosidad winsorizada (1%-99%),0.036,0.014,0.009,0.063,2730,35
+Sin ICBC ni Citibank,0.041,0.015,0.011,0.070,2574,33
+Sin marzo-diciembre 2020 (alivio Covid-19),0.044,0.017,0.010,0.078,2380,35
+"Sin marzo 2020 a junio 2022 (alivio, rebote y rezagos)",0.055,0.061,-0.065,0.175,1750,35
+Con variable binaria de alivio Covid-19 (2020-03 a 2021-12),0.026,0.012,0.002,0.050,2730,35
+Todas las entidades con datos en la ventana (panel no balanceado),0.055,0.019,0.018,0.091,3283,50
+Dinámico (con morosidad rezagada): efecto de corto plazo,0.002,0.004,-0.006,0.011,2729,35
+Dinámico: efecto de largo plazo = suma de coef. / (1 - ρ),0.053,0.101,-0.145,0.251,2729,35
+"Sin rezagos, 2019-01 a 2025-12, con obs. anómala de Proempresa",0.018,0.006,0.007,0.029,2940,35
+"Sin rezagos, 2019-01 a 2025-12, sin obs. anómala de Proempresa",0.018,0.005,0.007,0.028,2939,35
+Solo banca múltiple (EE Driscoll-Kraay),0.010,0.008,-0.005,0.025,1170,15
+Solo empresas financieras (EE Driscoll-Kraay),0.042,0.029,-0.015,0.099,468,6
+Solo cajas municipales (EE Driscoll-Kraay),0.047,0.027,-0.005,0.099,780,10
+Solo cajas rurales (EE Driscoll-Kraay),0.042,0.025,-0.007,0.091,312,4

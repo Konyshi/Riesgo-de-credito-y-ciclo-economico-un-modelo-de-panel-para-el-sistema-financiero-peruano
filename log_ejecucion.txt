@@ -850,3 +850,35 @@
 [2026-11-28 04:46:14 UTC] Base procesada guardada: datos_procesados/datos_procesados_2024200511D.csv | filas=4127 | columnas=26 (variables sustantivas=19)
 [2026-11-28 04:46:14 UTC] SHA-256 de datos_procesados: ff082ad7e7a81e8289f88d67a4708a5e986b93a6e395a3eae51a8f664d632ce5
 [2026-11-28 04:46:14 UTC] FIN limpieza de datos | errores=0
+[2026-11-29 03:20:27 UTC] ======================================================================
+[2026-11-29 03:20:27 UTC] INICIO análisis | matrícula 2024200511D
+[2026-11-29 03:20:27 UTC] Python 3.13.18 | pandas 2.2.3 | numpy 2.4.6 | statsmodels 0.15.0 | linearmodels 7.1 | matplotlib 3.10.0
+[2026-11-29 03:20:27 UTC] Hash SHA-256 de la base procesada: ff082ad7e7a81e8289f88d67a4708a5e986b93a6e395a3eae51a8f664d632ce5
+[2026-11-29 03:20:27 UTC] Integridad: el hash COINCIDE con el declarado en el README
+[2026-11-29 03:20:27 UTC] Base: 4127 filas | panel balanceado: 35 entidades, 3360 observaciones | anomalía documentada excluida: 1 fila(s)
+[2026-11-29 03:20:27 UTC] Tabla 1 (descriptivos) guardada
+[2026-11-29 03:20:31 UTC] Figuras 1, 2, 5 y 6 guardadas
+[2026-11-29 03:20:31 UTC] Tabla 2 guardada | VIF máximo = 4.8
+[2026-11-29 03:20:32 UTC] ADVERTENCIA: la covarianza 'doble' no era semidefinida positiva (modelo 3); se aplicó la corrección de autovalores (Cameron, Gelbach y Miller, 2011)
+[2026-11-29 03:20:33 UTC] Modelo (3): efecto acumulado del ciclo = 0.038 pp (EE entidad 0.014; EE entidad y mes 0.013) | N=2730 | entidades=35 | R2 intragrupo=0.045
+[2026-11-29 03:20:33 UTC] Observaciones: la base del panel tiene 3360; los modelos con rezagos usan 2730 porque el PBI interanual y sus rezagos solo existen desde 2019-07
+[2026-11-29 03:20:33 UTC] Tablas 3 y 4 y figura 3 guardadas
+[2026-11-29 03:20:34 UTC] Modelo dinámico: ρ (persistencia) = 0.955 | corto plazo = 0.002 pp | largo plazo = 0.053 pp (EE 0.101)
+[2026-11-29 03:20:34 UTC] ADVERTENCIA: ρ=0.955 > 0.95; el efecto de largo plazo es muy inestable, interprételo con cautela
+[2026-11-29 03:20:35 UTC] Tabla 5 y figura 4 guardadas | efecto acumulado mín.=0.002 | máx.=0.055
+[2026-11-29 03:20:35 UTC] Wald ciclo = 0: chi2=14.51 (gl=3) p=0.002 | Wald interacciones = 0: chi2=25.19 (gl=9) p=0.003
+[2026-11-29 03:20:35 UTC] Composición: 52 entidades en total | 35 en el panel | 17 fuera | nombres originales distintos = 71
+[2026-11-29 03:20:35 UTC] Tabla 11 (fuentes y variables) generada desde diccionario_variables.md | variables=8
+[2026-11-29 03:20:35 UTC] SHA-256 tabla10_homologaciones.csv: c96770837a3938b0002295f93676c81a8608fa05a54f80808f16d2809db92268
+[2026-11-29 03:20:35 UTC] SHA-256 tabla11_fuentes_variables.csv: 8f3e4c291c905be15aa10ca91fc76af365a3f57be0adcf2f692c3e9a4ce08471
+[2026-11-29 03:20:35 UTC] SHA-256 tabla1_descriptivos.csv: 26d4134a9eb21f9c6a7dc192116e6481ce78353172a91affe06eafe691793cbc
+[2026-11-29 03:20:35 UTC] SHA-256 tabla2_colinealidad.csv: 01593acfb7b152d406c3c7a0ad68ff850349f11fef715cbf18519832c51c2877
+[2026-11-29 03:20:35 UTC] SHA-256 tabla3_regresiones.csv: edd5a9ab37840f3804971d9ad4cebb9b215099fca95f858923f5c2e0a3e3cb71
+[2026-11-29 03:20:35 UTC] SHA-256 tabla4_errores_estandar.csv: d368d253d060aba50420a6e1062fbc5284921222d5c5cc576b89f49280e6c4c9
+[2026-11-29 03:20:35 UTC] SHA-256 tabla5_robustez.csv: 5d7efb0adbf12790f38bf7419e8b53a40da3ba048f675ecfac920b5f85b03c93
+[2026-11-29 03:20:35 UTC] SHA-256 tabla6_pruebas_conjuntas.csv: c82cda5a5261f9ff07bc8b42cb91711ae225addb96ef589f3547ba3975b0ebfe
+[2026-11-29 03:20:35 UTC] SHA-256 tabla7_descriptivos_macro.csv: 54e7f20b131ad4298b547e13a821b842b76807f52e628d06ae84fbb59de8525d
+[2026-11-29 03:20:35 UTC] SHA-256 tabla8_composicion_panel.csv: 29d6c6002c278764f361eee9192ab2c4672f260151e696737651b40acc5d0ea3
+[2026-11-29 03:20:35 UTC] SHA-256 tabla9_entidades_fuera_panel.csv: 26897d753481b9afac64cb2f8b10ce01f755c92eb28c196de011e60b791ef5ed
+[2026-11-29 03:20:35 UTC] Salidas: 11 tablas (CSV y LaTeX) y 6 figuras (PDF y PNG) en salidas/
+[2026-11-29 03:20:35 UTC] FIN análisis | errores=0

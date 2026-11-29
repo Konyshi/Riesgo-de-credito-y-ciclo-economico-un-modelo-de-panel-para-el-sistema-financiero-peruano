@@ -1,0 +1,3 @@
+Hipótesis nula,χ²,g.l.,p-valor
+"Los 3 coeficientes del ciclo (t, t-3, t-6) son cero [modelo (3)]",14.51,3,0.002
+Las 9 interacciones del ciclo con el tipo de entidad son cero [modelo (4)],25.19,9,0.003

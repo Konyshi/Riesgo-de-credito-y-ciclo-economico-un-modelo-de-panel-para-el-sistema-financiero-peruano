@@ -1,0 +1,50 @@
+\begin{table}[htbp]
+\centering
+\caption{Efecto del ciclo económico sobre la morosidad: panel con efectos fijos}
+\label{tab:regresiones}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Variable & (1) & (2) & (3) & (4) \\
+\midrule
+Crecimiento interanual del PBI (t) & 0.018*** & 0.018*** & 0.018*** & 0.013 \\
+ & (0.006) & (0.005) & (0.006) & (0.009) \\
+Crecimiento interanual del PBI (t-3) &  &  & 0.019*** & 0.014** \\
+ &  &  & (0.007) & (0.007) \\
+Crecimiento interanual del PBI (t-6) &  &  & 0.001 & -0.001 \\
+ &  &  & (0.006) & (0.007) \\
+Tasa activa TAMN (\%) &  & 0.024 & 0.222 & 0.223 \\
+ &  & (0.155) & (0.157) & (0.157) \\
+Desempleo Lima Metropolitana (\%) &  & 0.093** & 0.144*** & 0.144*** \\
+ &  & (0.042) & (0.043) & (0.043) \\
+Log del tipo de cambio &  & 0.319 & 2.122 & 2.159 \\
+ &  & (3.558) & (4.436) & (4.444) \\
+Log de créditos directos &  &  & -2.298 & -2.329 \\
+ &  &  & (1.470) & (1.471) \\
+PBI (t) x Empresas financieras &  &  &  & 0.019 \\
+ &  &  &  & (0.013) \\
+PBI (t) x Cajas municipales &  &  &  & 0.001 \\
+ &  &  &  & (0.011) \\
+PBI (t) x Cajas rurales &  &  &  & 0.013 \\
+ &  &  &  & (0.012) \\
+PBI (t-3) x Empresas financieras &  &  &  & 0.009 \\
+ &  &  &  & (0.012) \\
+PBI (t-3) x Cajas municipales &  &  &  & 0.008 \\
+ &  &  &  & (0.008) \\
+PBI (t-3) x Cajas rurales &  &  &  & 0.016 \\
+ &  &  &  & (0.011) \\
+PBI (t-6) x Empresas financieras &  &  &  & -0.017 \\
+ &  &  &  & (0.027) \\
+PBI (t-6) x Cajas municipales &  &  &  & 0.009 \\
+ &  &  &  & (0.011) \\
+PBI (t-6) x Cajas rurales &  &  &  & 0.021 \\
+ &  &  &  & (0.029) \\
+Observaciones & 2,730 & 2,730 & 2,730 & 2,730 \\
+Entidades & 35 & 35 & 35 & 35 \\
+R2 intragrupo & 0.008 & 0.022 & 0.045 & 0.051 \\
+Prueba F de efectos fijos (p-valor) & 168.6 (0.000) & 170.8 (0.000) & 110.3 (0.000) & 108.8 (0.000) \\
+Efectos fijos de entidad & Sí & Sí & Sí & Sí \\
+\bottomrule
+\end{tabular}
+\par\footnotesize \textit{Nota.} Variable dependiente: morosidad (\%). Panel balanceado de 35 entidades, 2019-07 a 2025-12. Errores estándar agrupados por entidad entre paréntesis. *** p<0.01, ** p<0.05, * p<0.1. Categoría base de las interacciones: banca múltiple.
+\end{table}
