@@ -194,14 +194,7 @@ Todas las tablas y figuras se regeneran con `codigo/04_analisis.py` a partir de 
 
 Nota del log: la persistencia estimada de la morosidad es muy alta (ρ = 0.955), por lo que el efecto de largo plazo del modelo dinámico se interpreta con cautela.
 
-## 11. Ética, legalidad y uso de IA
-
-- Solo se extrae información pública. No se recolectan datos personales (Ley N.º 29733).
-- Se revisó el `robots.txt` de cada servidor y quedó registrado en el log: el de `www.sbs.gob.pe` permite la ruta de interés; el de `intranet2.sbs.gob.pe` y el de BCRPData devuelven 404 (sin reglas publicadas).
-- Los scripts esperan al menos 1,5 segundos entre solicitudes y se identifican con un User-Agent con el código de matrícula y un correo de contacto.
-- **Uso de IA:** se empleó IA generativa (Claude, de Anthropic) como asistente para escribir y depurar el código de extracción, limpieza y análisis y para organizar la documentación. El autor ejecutó todos los scripts, verificó los datos contra las fuentes oficiales y los hashes, y puede explicar cada bloque de código. Ningún dato fue inventado, simulado ni escrito a mano: todos provienen de la ejecución de los scripts 01 y 02.
-
-## 12. Limitaciones conocidas
+## 11. Limitaciones conocidas
 
 - El desempleo disponible en BCRPData es el de **Lima Metropolitana** (promedio móvil de 3 meses), no el nacional.
 - La tasa activa (TAMN) es el promedio de las empresas bancarias en moneda nacional, no una tasa por entidad: varía solo en el tiempo.
